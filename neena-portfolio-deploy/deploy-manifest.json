@@ -1,0 +1,41 @@
+{
+  "entry": "index.html",
+  "hosting": [
+    "Netlify",
+    "Vercel",
+    "GitHub Pages"
+  ],
+  "build_required": false,
+  "assets_embedded": true,
+  "source_revision": 62,
+  "files": {
+    ".nojekyll": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "README-DEPLOY.md": {
+      "bytes": 2133,
+      "sha256": "433e189bafcff98e7dd7d0deda81a2077e3259b085eb8b0c2324fbddb546c0ff"
+    },
+    "favicon.svg": {
+      "bytes": 313,
+      "sha256": "7441e736e6da5a191f4545cf0d5e949ddffb1141e83c01aafa864c8cd82fc4c1"
+    },
+    "index.html": {
+      "bytes": 9972176,
+      "sha256": "e67dd903d951550d958be5b05a3a67022d2c4659e95f94e84b223084dfdc95b7"
+    },
+    "netlify.toml": {
+      "bytes": 343,
+      "sha256": "8aab2a99cc0cf01c539d3918649f00e95f155bf7b18614d7fc76f238bb67cb3d"
+    },
+    "robots.txt": {
+      "bytes": 23,
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+    },
+    "vercel.json": {
+      "bytes": 458,
+      "sha256": "097e63c00cdd3be3f17b69e78184bfed0a0b9c8acbb5c538601a26eb0bcce2b7"
+    }
+  }
+}
