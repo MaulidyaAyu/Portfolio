@@ -1,0 +1,28 @@
+{
+  "entry": "index.html",
+  "hosting": [
+    "Vercel",
+    "Netlify",
+    "GitHub Pages"
+  ],
+  "build_required": false,
+  "assets_embedded": true,
+  "source_revision": 62,
+  "favicon": "N monogram for Neena, burgundy with ice-blue accent",
+  "files": {
+    "README-DEPLOY.md": {
+      "bytes": 2133,
+      "sha256": "433e189bafcff98e7dd7d0deda81a2077e3259b085eb8b0c2324fbddb546c0ff"
+    },
+    "favicon.svg": {
+      "bytes": 1036,
+      "sha256": "a34db986f1c2b31fc7cfe571aaba263a6428ba22b55908668391e7f8c9d214af"
+    },
+    "index.html": {
+      "bytes": 9972258,
+      "sha256": "856c6f257baa46edebdf850bc2f897270a9380f952e400b78da2290a84ab1aed"
+    }
+  },
+  "cv_url_updated": true,
+  "cv_url": "https://drive.google.com/file/d/1xPYUCqYv1SZppDXp-JZWJPKnS-Oafz2a/view?usp=sharing"
+}
